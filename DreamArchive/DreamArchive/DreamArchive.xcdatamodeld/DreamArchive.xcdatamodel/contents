@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21754" systemVersion="22A380" minimumToolsVersion="Automatic" sourceLanguage="Objective-C" usedWithSwiftData="NO" userDefinedModelVersionIdentifier="">
+    <entity name="DADream" representedClassName="DADream" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="title" optional="YES" attributeType="String"/>
+        <attribute name="content" optional="YES" attributeType="String"/>
+        <attribute name="date" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="emotion" optional="NO" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="clarity" optional="NO" attributeType="Integer 16" defaultValueString="5" usesScalarValueType="YES"/>
+        <attribute name="realism" optional="NO" attributeType="Integer 16" defaultValueString="5" usesScalarValueType="YES"/>
+        <attribute name="colorMode" optional="NO" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="type" optional="NO" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="characterIDs" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="NSArray"/>
+        <attribute name="locationIDs" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="NSArray"/>
+        <attribute name="episodeID" optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="isFavorite" optional="NO" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="DACharacter" representedClassName="DACharacter" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="name" optional="NO" attributeType="String"/>
+        <attribute name="note" optional="YES" attributeType="String"/>
+        <attribute name="firstAppearance" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="lastAppearance" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="appearanceCount" optional="NO" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="avatarColor" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="DALocation" representedClassName="DALocation" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="name" optional="NO" attributeType="String"/>
+        <attribute name="note" optional="YES" attributeType="String"/>
+        <attribute name="firstAppearance" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="lastAppearance" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="appearanceCount" optional="NO" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="x" optional="NO" attributeType="Float" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="y" optional="NO" attributeType="Float" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="DAEpisode" representedClassName="DAEpisode" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="title" optional="YES" attributeType="String"/>
+        <attribute name="summary" optional="YES" attributeType="String"/>
+        <attribute name="dreamIDs" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="NSArray"/>
+        <attribute name="createdAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="updatedAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="coverEmotion" optional="NO" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="DAMapEdge" representedClassName="DAMapEdge" syncable="YES">
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="fromLocationID" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="toLocationID" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="strength" optional="NO" attributeType="Integer 16" defaultValueString="1" usesScalarValueType="YES"/>
+    </entity>
+</model>

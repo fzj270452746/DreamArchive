@@ -1,0 +1,16 @@
+PODS:
+  - Reachability (3.7.7)
+
+DEPENDENCIES:
+  - Reachability
+
+SPEC REPOS:
+  trunk:
+    - Reachability
+
+SPEC CHECKSUMS:
+  Reachability: 8bf74b755b2993968c344b465c13e602db2b1044
+
+PODFILE CHECKSUM: cd2756fa2fc5e41375a85a3cfac994f2bfc95520
+
+COCOAPODS: 1.16.2
